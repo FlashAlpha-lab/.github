@@ -100,13 +100,13 @@ Get your API key at **[flashalpha.com](https://flashalpha.com/?utm_source=github
 | Charts and platforms | [TradingView GEX by FlashAlpha](https://github.com/FlashAlpha-lab/tradingview-gex-flashalpha), [QuantConnect LEAN data](https://github.com/FlashAlpha-lab/flashalpha-quantconnect) |
 | Learn and examples | [GEX explained](https://github.com/FlashAlpha-lab/gex-explained), [0DTE options analytics](https://github.com/FlashAlpha-lab/0dte-options-analytics), [Volatility surface in Python](https://github.com/FlashAlpha-lab/volatility-surface-python), [Examples](https://github.com/FlashAlpha-lab/flashalpha-examples), [Historical backtest examples](https://github.com/FlashAlpha-lab/flashalpha-historical-examples), [Fill simulator](https://github.com/FlashAlpha-lab/flashalpha-fill-simulator), [Awesome options analytics](https://github.com/FlashAlpha-lab/awesome-options-analytics) |
 
-**Stay safe.** Only repositories under [github.com/FlashAlpha-lab](https://github.com/FlashAlpha-lab) are official. FlashAlpha never asks you to download an archive, type an archive password, or run a program as administrator. If a repository that uses the FlashAlpha name asks you to do that, do not run it, and [report it to GitHub](https://github.com/contact/report-abuse).
+**Stay safe.** Only repositories under [github.com/FlashAlpha-lab](https://github.com/FlashAlpha-lab) are official. FlashAlpha never asks you to download an archive, type an archive password, or run a program as administrator. If a repository that uses the FlashAlpha name asks you to do that, do not run it, and [report it to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam#reporting-a-repository).
 
 ---
 
 ## Links
 
 - [flashalpha.com](https://flashalpha.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=links): API keys, docs, pricing
-- [flashalpha.com/docs](https://flashalpha.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=links): API documentation
+- [flashalpha.com/docs](https://flashalpha.com/docs/lab-api-overview?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=links): API documentation
 - [PyPI: flashalpha](https://pypi.org/project/flashalpha/): Python SDK
 - [TradingView GEX by FlashAlpha](https://github.com/FlashAlpha-lab/tradingview-gex-flashalpha): open-source GEX chart with call wall, put wall, gamma flip and max pain on a live candlestick chart
