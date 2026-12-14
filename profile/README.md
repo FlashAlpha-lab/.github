@@ -33,14 +33,14 @@ pip install flashalpha
 This example runs on a Free key. It picks the next AAPL expiry and asks for gamma exposure by strike.
 
 ```python
-from datetime import date
+from datetime import datetime, timezone
 from flashalpha import FlashAlpha
 
 fa = FlashAlpha("YOUR_API_KEY")  # Free key: flashalpha.com
 
 # Free keys cover one expiry at a time on tracked stocks such as AAPL.
 expiries = [e["expiration"] for e in fa.options("AAPL")["expirations"]]
-next_expiry = next(e for e in expiries if e > date.today().isoformat())
+next_expiry = next(e for e in expiries if e > datetime.now(timezone.utc).date().isoformat())
 
 gex = fa.gex("AAPL", expiration=next_expiry)
 print(f"Net GEX: ${gex['net_gex']:,.0f}")
@@ -78,7 +78,7 @@ print(f"Gamma flip: {gex['gamma_flip']} ({gex['gamma_flip_status']})")
 }
 ```
 
-`gamma_flip` is a number only when `gamma_flip_status` is `"available"`. Other status codes mean no level is published for that chain.
+`gamma_flip` is a certified level when `gamma_flip_status` is `"available"`. A number with any other status is an unverified level, and `null` means no level was found for that chain.
 
 ---
 
